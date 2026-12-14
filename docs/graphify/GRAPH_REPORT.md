@@ -1,7 +1,7 @@
-# Graph Report - slackbotmention  (2026-12-07)
+# Graph Report - slackbotmention  (2026-12-14)
 
 ## Corpus Check
-- Corpus is ~14,411 words - fits in a single context window. You may not need a graph.
+- Corpus is ~14,453 words - fits in a single context window. You may not need a graph.
 
 ## Summary
 - 35 nodes · 45 edges · 4 communities (2 shown, 2 thin omitted)
